@@ -3,7 +3,7 @@ module paepcke.de/tlsinfo
 go 1.27.3
 
 require (
-	golang.org/x/crypto v0.61.0
+	golang.org/x/crypto v0.62.0
 	paepcke.de/certinfo v0.1.78
 	paepcke.de/reportstyle v0.1.29
 )
